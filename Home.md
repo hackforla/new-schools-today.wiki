@@ -1,6 +1,6 @@
 Welcome to the new-schools-today wiki!
 
-### Welcome to the HackforLA.org Website Wiki!
+### Welcome to the New Schools Today Wiki!
 
 
 ***
