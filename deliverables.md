@@ -6,9 +6,7 @@
 * [Slidedeck #2](https://docs.google.com/presentation/d/1Z6Kj8G4ZWrjb3gewJVKCdy9c45zkpc58g17WaXZQqYQ/edit#slide=id.g80dd05eefa_0_438)
 
 ### One Sheet
-A document that serves as a:
-Flyer for workshop that is available on the exhibit hall table
-Take home instructions or link to self teaching instructions
+A document that serves as a flyer for workshop that is available on the exhibit hall table & Take home instructions or link to self teaching instructions
 * [Intro to programming one sheet](https://drive.google.com/open?id=1xedAT723u99_SnAOtiMdl7uAKP3xWaH58-RBKdgKmqs)
 * [Logo Design one sheet](https://docs.google.com/document/d/14HqQYz0YkCoUxKZYui_ly0PsN1PUHb26Wugsw4okpvY/edit?usp=sharing)
 * [Mobile App Development one sheet](https://docs.google.com/document/d/14rhD4lhpF58pqecjzTlOu-T6YwKgLmuKb93AYUzazbA/edit?usp=sharing)
