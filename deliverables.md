@@ -1,4 +1,5 @@
-# UCLA Presentation
+![explortech.la logo image](https://user-images.githubusercontent.com/37763229/75634545-d647c700-5bc3-11ea-9e44-e9399149b636.png)
+# UCLA Conference Presentation
 
 * [Workshop writeup](https://docs.google.com/document/d/1CD8XM5Orsrmy-tHcSW32OR69hsGjnWRf5EVB3sF5ZCU/edit#)
 
