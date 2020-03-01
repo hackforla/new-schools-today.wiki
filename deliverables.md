@@ -3,3 +3,22 @@ UCLA Presentation
 * [Workshop writeup](https://docs.google.com/document/d/1CD8XM5Orsrmy-tHcSW32OR69hsGjnWRf5EVB3sF5ZCU/edit#)
 
 * [Slidedeck](https://docs.google.com/presentation/d/1ZeKwEBrR8Pa3blMogh1M3OWRz9tfKpC6j12jP9IS3Vw/edit#slide=id.g80d87cd204_3_74)
+
+### One Sheet
+A document that serves as a:
+Flyer for workshop that is available on the exhibit hall table
+Take home instructions or link to self teaching instructions
+* [Intro to programming one sheet](https://drive.google.com/open?id=1xedAT723u99_SnAOtiMdl7uAKP3xWaH58-RBKdgKmqs)
+* [Logo Design one sheet](https://docs.google.com/document/d/14HqQYz0YkCoUxKZYui_ly0PsN1PUHb26Wugsw4okpvY/edit?usp=sharing)
+* [Mobile App Development one sheet](https://docs.google.com/document/d/14rhD4lhpF58pqecjzTlOu-T6YwKgLmuKb93AYUzazbA/edit?usp=sharing)
+
+
+### Workshops
+* All levels welcome:
+  * [Intro to programming]() We’ll go over the fundamentals of programming using the online resource freeCodeCamp.org. We’ll go through declaring variables, storing values, and doing math in JavaScript. We’ll also discuss how you guys can continue programming in the future.
+  * [Logo Design]() You’ll learn the principles of creating a clean, modern logo that’s timeless and works anywhere, using specific design decisions and branding fundamentals.
+
+Experience required: Self Test in Doc below
+* [Mobile App Development](https://docs.google.com/document/d/13PqhsW63kOYP_rygriVnD7cV13KQQLvdx9d4lC3GdIU/edit?usp=sharing) 
+You will create a simple Material app using modern OOP component structure, and 2 common use cases. You will leave with the foundation you need to make your own app.
+
