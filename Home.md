@@ -6,11 +6,7 @@ Welcome to the new-schools-today wiki!
 ***
 ### Project Definition
 
-Redesign the structure and design of the Hack for LA website to achieve the following goals:
-
-1. Create interest in participating with Hack for LA.
-2. Support participation via providing: (a) Information about logistics of participation (b) Information about potential volunteer roles (c) Information about projects.
-3. Generate financial support for Hack for LA from individual donors and institutional sponsors.
+We’re building a platform for students across LA County to create more accessible school-related apps and web apps. Our desired impact is to make students feel more welcomed and included in their community through an online academic environment created by peers, for peers
 
 ### [Introduction to the Project](https://github.com/hackforla/new-schools-today/wiki/Introduction-to-the-Project)
 
