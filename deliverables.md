@@ -4,6 +4,7 @@
 
 * [Slidedeck #1](https://docs.google.com/presentation/d/1ZeKwEBrR8Pa3blMogh1M3OWRz9tfKpC6j12jP9IS3Vw/edit#slide=id.g80d87cd204_3_74)
 * [Slidedeck #2](https://docs.google.com/presentation/d/1Z6Kj8G4ZWrjb3gewJVKCdy9c45zkpc58g17WaXZQqYQ/edit#slide=id.g80dd05eefa_0_438)
+* [Slidedeck #3](https://docs.google.com/presentation/d/1B1jzhVGDLdfBMAPBaZusLdOlfw4H5U9VfiVmJ5N4giA/edit?usp=sharing)
 
 ### One Sheet
 A document that serves as a flyer for workshop that is available on the exhibit hall table & Take home instructions or link to self teaching instructions
