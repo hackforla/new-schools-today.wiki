@@ -10,7 +10,7 @@ We’re building a platform for students across LA County to create more accessi
 
 ### [Introduction to the Project](https://github.com/hackforla/new-schools-today/wiki/Introduction-to-the-Project)
 
-### [Joining the HackforLA.org Website Team](https://github.com/hackforla/new-schools-today/wiki/Joining-the-new-schools-today-team)
+### [Joining the New Schools Today Team](https://github.com/hackforla/new-schools-today/wiki/Joining-the-new-schools-today-team)
 
 ### [Team](https://github.com/hackforla/new-schools-today/wiki/team)
 
