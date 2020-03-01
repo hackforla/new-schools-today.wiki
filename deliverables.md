@@ -19,7 +19,7 @@ Take home instructions or link to self teaching instructions
   * **Intro to programming** We’ll go over the fundamentals of programming using the online resource freeCodeCamp.org. We’ll go through declaring variables, storing values, and doing math in JavaScript. We’ll also discuss how you guys can continue programming in the future.
   * [Logo Design]() You’ll learn the principles of creating a clean, modern logo that’s timeless and works anywhere, using specific design decisions and branding fundamentals.
 
-Experience required: Self Test in Doc below
-* [Mobile App Development](https://docs.google.com/document/d/13PqhsW63kOYP_rygriVnD7cV13KQQLvdx9d4lC3GdIU/edit?usp=sharing) 
+* Experience required: Self Test in Doc below
+  * [Mobile App Development](https://docs.google.com/document/d/13PqhsW63kOYP_rygriVnD7cV13KQQLvdx9d4lC3GdIU/edit?usp=sharing) 
 You will create a simple Material app using modern OOP component structure, and 2 common use cases. You will leave with the foundation you need to make your own app.
 
