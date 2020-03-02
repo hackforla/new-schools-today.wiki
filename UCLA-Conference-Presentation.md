@@ -1,11 +1,10 @@
 ![explortech.la logo image](https://user-images.githubusercontent.com/37763229/75634545-d647c700-5bc3-11ea-9e44-e9399149b636.png)
 # UCLA Conference Presentation
 
+#### Sent to Kaylie 03/02/2020 1:30pm
 * [Workshop writeup](https://docs.google.com/document/d/1CD8XM5Orsrmy-tHcSW32OR69hsGjnWRf5EVB3sF5ZCU/edit#)
+* [Slidedeck Draft #3](https://docs.google.com/presentation/d/1B1jzhVGDLdfBMAPBaZusLdOlfw4H5U9VfiVmJ5N4giA/edit?usp=sharing) 
 
-* [Slidedeck Draft #1](https://docs.google.com/presentation/d/1ZeKwEBrR8Pa3blMogh1M3OWRz9tfKpC6j12jP9IS3Vw/edit#slide=id.g80d87cd204_3_74)
-* [Slidedeck Draft #2](https://docs.google.com/presentation/d/1Z6Kj8G4ZWrjb3gewJVKCdy9c45zkpc58g17WaXZQqYQ/edit#slide=id.g80dd05eefa_0_438)
-* [Slidedeck Draft #3](https://docs.google.com/presentation/d/1B1jzhVGDLdfBMAPBaZusLdOlfw4H5U9VfiVmJ5N4giA/edit?usp=sharing) (Final draft for review)
 
 ### One Sheet
 A document that serves as a flyer for workshop that is available on the exhibit hall table & Take home instructions or link to self teaching instructions
