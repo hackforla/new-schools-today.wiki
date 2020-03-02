@@ -9,7 +9,7 @@
 
 ### One Sheet
 A document that serves as a flyer for workshop that is available on the exhibit hall table & Take home instructions or link to self teaching instructions
-* [Intro to programming one sheet](https://drive.google.com/open?id=1xedAT723u99_SnAOtiMdl7uAKP3xWaH58-RBKdgKmqs)
+* [Intro to programming one sheet](https://drive.google.com/open?id=1xedAT723u99_SnAOtiMdl7uAKP3xWaH58-RBKdgKmqs) - still needs editing of bios
 * [Logo Design one sheet](https://docs.google.com/document/d/14HqQYz0YkCoUxKZYui_ly0PsN1PUHb26Wugsw4okpvY/edit?usp=sharing)
 * [Mobile App Development one sheet](https://docs.google.com/document/d/14rhD4lhpF58pqecjzTlOu-T6YwKgLmuKb93AYUzazbA/edit?usp=sharing)
 
