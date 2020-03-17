@@ -24,6 +24,6 @@
 ## [Linked In](https://www.linkedin.com/in/araceli-aronin-623698169/)
 
 # **Photography/Research: Yamato Irie**
-![](https://media-exp1.licdn.com/dms/image/C5603AQFUiCff0r6-bA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=CC78mKh-hxjbiysFyQcL2k-2IWO_xvclvyirTT5vhqk)
-
+![](https://media-exp1.licdn.com/dms/image/C5603AQHq1Y29Rd32TA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=zgL4Dd7LPA1ym8SESdNVijkWjhy12CVuwFD0AumI7YM)
+## [Linked In](https://www.linkedin.com/in/yamato-irie-5a808314a/)
 # **Writing: Jordyn Feldman**
