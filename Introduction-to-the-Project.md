@@ -9,4 +9,5 @@ These 5 modules will be built by the New School Today team. However, in the futu
 
 The platform consists of 3 fundamental parts:
 -A website where users input data
--A mobile application 
+-A mobile application that displays that data
+-A server compiler that intakes data collected by the website and 
