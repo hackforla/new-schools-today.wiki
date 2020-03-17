@@ -7,7 +7,7 @@ Welcome to the new schools today development team! This guide will help get you 
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
 1. Join the [#hfla-site](https://hackforla.slack.com/archives/CQZ5R91C5) slack channel and introduce yourself.
-2. Slack our PM [Josh Bubar](https://hackforla.slack.com/archives/DN7UYAY5N) with your email address.
+2. Slack our PM [Josh Bubar](https://app.slack.com/client/T04502KQX/DMRCCRJ1L/user_profile/UMNNMHXV2) with your email address.
 3. Accept your Google Drive invite to access the shared folder.
 4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/15DytkyKzNUj-Up_ZFi5agcqWwCelg0uzH7mR2ikm4ME/edit). Then, Slack our PM with "Added to Roster".
 5. Read [Introduction to the Project](https://github.com/hackforla/new-schools-today/wiki/Introduction-to-the-Project).  
