@@ -15,7 +15,7 @@
 ## [Linked In](https://www.linkedin.com/in/ethan-hopkins-23292819a/)
 
 # **Mobile Developer: Henry Marks**
-![](https://media-exp1.licdn.com/dms/image/C4E03AQE8kRIihIJ2pA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=yZa6ZgDgggjTonCxQ8OVj5EvRkeMzmXzZ0mOA9XRcdM)
+![](https://media-exp1.licdn.com/dms/image/C5603AQHjZU_t45JYjA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=RjqfD0fzVfKlceF5Bczt-wetRE8rFHVJSckC-e1IYys)
 ## [Linked In](https://www.linkedin.com/in/henryesmarks/)
 
 # **Mobile Developer: Jason Telanoff**
