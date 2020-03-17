@@ -30,3 +30,4 @@
 ![](https://media-exp1.licdn.com/dms/image/C5603AQHq1Y29Rd32TA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=zgL4Dd7LPA1ym8SESdNVijkWjhy12CVuwFD0AumI7YM)
 ## [Linked In](https://www.linkedin.com/in/yamato-irie-5a808314a/)
 # **Writing: Jordyn Feldman**
+![](https://cdn.discordapp.com/attachments/680587872021250097/689341689525043260/Screen_Shot_2020-03-16_at_9.37.34_PM.png)
