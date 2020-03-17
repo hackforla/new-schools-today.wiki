@@ -11,7 +11,7 @@
 ## [Linked In](https://www.linkedin.com/in/jacob-zwang-6b607b155/)
 
 # **Web Developer: Ethan Hopkins**
-![](https://cdn.discordapp.com/attachments/680587872021250097/689334043598389274/image0.jpg)
+![](https://cdn.discordapp.com/attachments/680587872021250097/689335831902945280/Ethan.jpg)
 ## [Linked In](https://www.linkedin.com/in/ethan-hopkins-23292819a/)
 
 # **Mobile Developer: Henry Marks**
