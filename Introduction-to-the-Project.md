@@ -1,4 +1,4 @@
-New Schools Today is an open source platform of various modules created to help students transition into high school smoother. There are 5 modules set to be included in the first iteration.
+New Schools Today is an open source platform of various modules created to help students transition into high school more smoothly. There are 5 modules set to be included in the first iteration.
 
 These modules include a:
 1. Staff Directory
