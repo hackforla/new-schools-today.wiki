@@ -1,26 +1,26 @@
-**Benjamin Swerdlow**
+# **Benjamin Swerdlow**
 Technical Leadership
 
-**Joshua Bubar**
+# **Joshua Bubar**
 Administrative Project Management
 
-**Jacob Zwang**
+# **Jacob Zwang**
 Visual Design/Project Management
 
-**Ethan Hopkins**
+# **Ethan Hopkins**
 Web Developer
 
-**Henry Marks**
+# **Henry Marks**
 Mobile Development
 
-**Jason Telanoff**
+# **Jason Telanoff**
 Mobile Development
 
-**Araceli Aronin**
+# **Araceli Aronin**
 Development/writing
 
-**Yamato Irie**
+# **Yamato Irie**
 Photography/Research
 
-**Jordyn Feldman**
+# **Jordyn Feldman**
 Writing
