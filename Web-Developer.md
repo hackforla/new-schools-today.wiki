@@ -6,7 +6,7 @@
 
 4. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
-5. Communicate with [PM](https://app.slack.com/client/T04502KQX/DMRCCRJ1L/user_profile/UMNNMHXV2) or the [Tech Lead](https://app.slack.com/client/T04502KQX/DRJNVTAJJ) your interest in being assigned a task.
+5. Communicate with [PM](https://app.slack.com/client/T04502KQX/DMRCCRJ1L/user_profile/UMNNMHXV2) or the [Tech Lead](https://app.slack.com/client/T04502KQX/DRJNVTAJJ/user_profile/UKUHHS94L) your interest in being assigned a task.
 
 6. Review the Project Terminology.
 
