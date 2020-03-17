@@ -2,7 +2,7 @@
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view).
 
-3. Review the App and Website Boards and identify an actionable backlog item.
+3. Review the App and [Website](https://github.com/hackforla/new-schools-today/projects/2) Boards and identify an actionable backlog item.
 
 4. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
