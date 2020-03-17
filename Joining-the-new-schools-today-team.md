@@ -23,7 +23,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Web Developer](https://github.com/hackforla/new-schools-today/wiki/Web-Developer)
 
-[Mobile Developer](https://github.com/hackforla/new-schools-today/blob/master/README.md)
+[Mobile Developer](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
 
 [UI/UX Designer](https://github.com/hackforla/website/new-schools-today/UI-UX-Designer)
 
