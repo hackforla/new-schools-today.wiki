@@ -1,4 +1,4 @@
-1. Read the development [Readme](https://github.com/hackforla/new-schools-today/blob/master/nst-web/README.md) and set up your development environment.
+1. Read the web development [Readme](https://github.com/hackforla/new-schools-today/blob/master/nst-web/README.md) and set up your development environment.
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view).
 
