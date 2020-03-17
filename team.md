@@ -8,19 +8,17 @@
 ![](https://media-exp1.licdn.com/dms/image/C5603AQGP96mu1J-t8g/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=MyDTdcryo_4aT7qWIf1b9qNwIj_QQ2M9TCChQiOHEwQ)
 
 # **Web Developer: Ethan Hopkins**
+![](https://cdn.discordapp.com/attachments/675859290057080851/689317167786754068/image0.jpg)
 
+# **Mobile Development: Henry Marks**
+![](https://cdn.discordapp.com/attachments/675859290057080851/689318733453590537/image0.png)
 
-# **Henry Marks**
-Mobile Development
+# **Mobile Development: Jason Telanoff**
 
-# **Jason Telanoff**
-Mobile Development
+# **Development/writing: Araceli Aronin**
+![](https://media-exp1.licdn.com/dms/image/C5603AQEjpFPuMSI0qQ/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=-nbsbByi6YE1v5UgYaVfvArVny-ulABwOlCufOwPWP0)
 
-# **Araceli Aronin**
-Development/writing
+# **Photography/Research: Yamato Irie**
 
-# **Yamato Irie**
-Photography/Research
+# **Writing: Jordyn Feldman**
 
-# **Jordyn Feldman**
-Writing
