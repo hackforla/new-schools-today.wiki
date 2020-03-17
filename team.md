@@ -17,8 +17,11 @@
 # **Mobile Developer: Henry Marks**
 ![](https://media-exp1.licdn.com/dms/image/C4E03AQE8kRIihIJ2pA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=yZa6ZgDgggjTonCxQ8OVj5EvRkeMzmXzZ0mOA9XRcdM)
 ## [Linked In](https://www.linkedin.com/in/henryesmarks/)
+
 # **Mobile Developer: Jason Telanoff**
+![](https://cdn.discordapp.com/attachments/680587872021250097/689341012643938312/Screen_Shot_2020-03-16_at_10.12.54_PM.png)
 ## [Linked In](https://www.linkedin.com/in/jason-telanoff-5a3767198/)
+
 # **Development/writing: Araceli Aronin**
 ![](https://media-exp1.licdn.com/dms/image/C5603AQEjpFPuMSI0qQ/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=-nbsbByi6YE1v5UgYaVfvArVny-ulABwOlCufOwPWP0)
 ## [Linked In](https://www.linkedin.com/in/araceli-aronin-623698169/)
