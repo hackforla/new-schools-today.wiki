@@ -1,1 +1,26 @@
-[Team Roster](https://docs.google.com/spreadsheets/d/15DytkyKzNUj-Up_ZFi5agcqWwCelg0uzH7mR2ikm4ME/edit?usp=drive_web&ouid=104692234727544931987)
+**Benjamin Swerdlow**
+Technical Leadership
+
+**Joshua Bubar**
+Administrative Project Management
+
+**Jacob Zwang**
+Visual Design/Project Management
+
+**Ethan Hopkins**
+Web Developer
+
+**Henry Marks**
+Mobile Development
+
+**Jason Telanoff**
+Mobile Development
+
+**Araceli Aronin**
+Development/writing
+
+**Yamato Irie**
+Photography/Research
+
+**Jordyn Feldman**
+Writing
