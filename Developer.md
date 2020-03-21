@@ -12,7 +12,7 @@ If you know:
 - Flutter
 - App development
 
-Consider Contributing to the [Mobile Team](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
+Consider Contributing to the [Mobile Team](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer):
 
 1. Read the web development [Readme](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/README.md) and set up your development environment.
 
