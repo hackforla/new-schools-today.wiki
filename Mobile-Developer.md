@@ -1,6 +1,6 @@
 1. Read the web development [Readme](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/README.md) and set up your development environment.
 
-2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view).
+2. Review the [New Schools Today Roadmap](https://docs.google.com/document/d/1e1b-dIXKDSRyA0BBsBJmnULWuGDliVQTW1bwgxAOj78/edit?usp=sharing).
 
 3. Review the [website kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
 
