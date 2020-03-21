@@ -25,7 +25,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Mobile Developer](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/website/new-schools-today/UI-UX-Designer)
+[UI/UX Designer](https://github.com/hackforla/website/new-schools-today/wiki/UI-UX-Designer)
 
 [Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)
 
