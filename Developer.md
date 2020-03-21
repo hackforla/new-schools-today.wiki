@@ -14,10 +14,3 @@ If you know:
 
 Consider Contributing to the [Mobile Team](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
 
-If you know:
-- Python
-- R
-- Data Science tools
-
-Consider joining the [Data Science Team](https://github.com/hackforla/website/wiki/Data-Scientist)
-
