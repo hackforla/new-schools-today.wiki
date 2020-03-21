@@ -23,3 +23,7 @@ We’re building a platform for students across LA County to create more accessi
 ### [Deliverables](https://github.com/hackforla/new-schools-today/wiki/deliverables)
 
 ### [Project Terminology](https://github.com/hackforla/new-schools-today/wiki/Project-Terminology)
+
+
+
+![check this out](https://user-images.githubusercontent.com/59858341/74113930-13d4a980-4b5c-11ea-8f0d-3ec49c3c6987.png)
