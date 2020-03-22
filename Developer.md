@@ -13,7 +13,7 @@
 - [Dart](https://dart.dev/)
 - [Flutter](https://flutter.dev/) 
 - App development
-- [Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG), 
+- [Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG)
 
 
 [Mobile app kanban board](https://github.com/hackforla/new-schools-today/projects/2)
