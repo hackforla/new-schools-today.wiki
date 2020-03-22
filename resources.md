@@ -3,7 +3,7 @@
 - [Google Drive](https://drive.google.com/drive/u/0/folders/1eN_qqqeJZVZwadf52xfzwwprLxN0WzOM)
 
 
-### Technologies
+### Development resources
 - [Material UI](https://material-ui.com/)
 - [Dart](https://dart.dev/)
 - [Flutter](https://flutter.dev/) 
