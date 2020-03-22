@@ -1,13 +1,13 @@
 1. Explore our two teams
 
-##[Website Team](https://github.com/hackforla/new-schools-today/wiki/Web-Developer)
+## Website Team
 - JavaScript
 - React
 - Website development
 
 [website kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
 
-##[Mobile Team](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
+## [Mobile Team](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
 - Dart
 - Flutter
 - App development
