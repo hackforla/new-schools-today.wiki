@@ -4,21 +4,24 @@
 - JavaScript
 - React
 - Website development
+- [Material UI](https://material-ui.com/)
 
-[website kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
+[Website readme](https://github.com/hackforla/new-schools-today/blob/master/nst-web/README.md)
+[Website kanban board](https://github.com/hackforla/new-schools-today/projects/2) 
 
-## [Mobile Team](https://github.com/hackforla/new-schools-today/wiki/Mobile-Developer)
-- Dart
-- Flutter
+## Mobile Team
+- [Dart](https://dart.dev/)
+- [Flutter](https://flutter.dev/) 
 - App development
+- [Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG), 
 
-[Flutter](https://flutter.dev/), [Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG), [Dart](https://dart.dev/),  and [Material Design Standards](https://material.io/design/)
 
-[mobile app development Readme](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/README.md)
+[Mobile app kanban board](https://github.com/hackforla/new-schools-today/projects/2)
+[Mobile app development Readme](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/README.md)
 
 2. Read the readme and set up your development environment.
 
-3. Study the development technologies that we are using
+3. Study the [Material Design Standards](https://material.io/design/)
 
 4. Review the [New Schools Today Roadmap](https://docs.google.com/document/d/1e1b-dIXKDSRyA0BBsBJmnULWuGDliVQTW1bwgxAOj78/edit?usp=sharing).
 
