@@ -23,11 +23,11 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Developer](https://github.com/hackforla/new-schools-today/wiki/Developer)
 
-[UI/UX Designer](https://github.com/hackforla/website/new-schools-today/wiki/UI-UX-Designer)
+[UI/UX Designer](https://github.com/hackforla/new-schools-today/wiki/UI-UX-Designer)
 
 [Data Scientist](https://github.com/hackforla/new-schools-today/wiki/Data-Scientist)
 
-[Copywriter](https://github.com/hackforla/website/new-schools-today/wiki/Copywriter)
+[Copywriter](https://github.com/hackforla/new-schools-today/wiki/Copywriter)
 
 [Project Manager](https://github.com/hackforla/new-schools-today/wiki/Project-Manager)
 
