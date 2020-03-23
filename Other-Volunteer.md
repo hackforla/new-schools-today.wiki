@@ -1,5 +1,5 @@
 If you know:
-- Microsoft office
+- Google suite
 - Social Media
 - Product ownership
 - Business analytics
