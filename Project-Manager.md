@@ -1,0 +1,1 @@
+Please contact our current Project Manager [Josh Bubar](https://app.slack.com/client/T04502KQX/CQZ5R91C5/user_profile/UMNNMHXV2) if you are interested in contributing or have prior experience. We would love to have you contribute.
