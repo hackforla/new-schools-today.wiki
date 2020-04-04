@@ -10,15 +10,15 @@
 ![](https://media-exp1.licdn.com/dms/image/C5603AQGP96mu1J-t8g/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=MyDTdcryo_4aT7qWIf1b9qNwIj_QQ2M9TCChQiOHEwQ)
 ## [Linked In](https://www.linkedin.com/in/jacob-zwang-6b607b155/)
 
-# **Web Developer: Ethan Hopkins**
+# **Web Development: Ethan Hopkins**
 ![](https://cdn.discordapp.com/attachments/680587872021250097/689335831902945280/Ethan.jpg)
 ## [Linked In](https://www.linkedin.com/in/ethan-hopkins-23292819a/)
 
-# **Mobile Developer: Henry Marks**
+# **Mobile Development: Henry Marks**
 ![](https://media-exp1.licdn.com/dms/image/C5603AQHjZU_t45JYjA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=RjqfD0fzVfKlceF5Bczt-wetRE8rFHVJSckC-e1IYys)
 ## [Linked In](https://www.linkedin.com/in/henryesmarks/)
 
-# **Mobile Developer: Jason Telanoff**
+# **Mobile Development: Jason Telanoff**
 ![](https://cdn.discordapp.com/attachments/680587872021250097/689341012643938312/Screen_Shot_2020-03-16_at_10.12.54_PM.png)
 ## [Linked In](https://www.linkedin.com/in/jason-telanoff-5a3767198/)
 
