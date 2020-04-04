@@ -30,7 +30,7 @@ Consider Contributing to the Mobile Team:
 
   2. Read the app development [contributing document](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/CONTRIBUTING.md) and set up your development environment.
 
-3. Review the [website kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
+3. Review the [app development kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
 
 4. Study [Flutter](https://flutter.dev/), [Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG), [Dart](https://dart.dev/),  and [Material Design Standards](https://material.io/design/).
 
