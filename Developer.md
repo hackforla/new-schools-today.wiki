@@ -28,7 +28,7 @@ If you know:
 
 Consider Contributing to the Mobile Team:
 
-  2. Read the app development [Readme](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/README.md) and set up your development environment.
+  2. Read the app development [contributing document](https://github.com/hackforla/new-schools-today/blob/master/nstAppTemplate/CONTRIBUTING.md) and set up your development environment.
 
 3. Review the [website kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
 
