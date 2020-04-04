@@ -12,7 +12,7 @@ If you know:
 
 Consider contributing to the Website Team:
 
-  2. Read the web development [Readme](https://github.com/hackforla/new-schools-today/blob/master/nst-web/README.md) and set up your development environment.
+  2. Read the web development [contributing document](https://github.com/hackforla/new-schools-today/blob/master/nst-web/CONTRIBUTING.md) and set up your development environment.
 
 
 3. Review the [website kanban board](https://github.com/hackforla/new-schools-today/projects/2) Boards and identify an actionable backlog item.
