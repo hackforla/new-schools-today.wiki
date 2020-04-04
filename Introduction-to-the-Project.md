@@ -7,7 +7,7 @@ These modules include a:
 4. School Policy List
 5. School Activities list
 
-These 5 modules will be built by the New School Today team. However, in the future more modules will be contributed by non team developers. 
+These 5 modules will be built by the New School Today team. However, in the future more modules will be contributed by future team developers. 
 
 The platform consists of 3 fundamental parts:
 1. A website where users input data
