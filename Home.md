@@ -14,8 +14,6 @@ We’re building a platform for students across LA County to create more accessi
 
 ### [Team](https://github.com/hackforla/new-schools-today/wiki/team)
 
-### [Tools](https://github.com/hackforla/new-schools-today/wiki/tools)
-
 ### [Resources](https://github.com/hackforla/new-schools-today/wiki/resources)
 
 ### [Agendas](https://github.com/hackforla/new-schools-today/wiki/agendas)
