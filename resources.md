@@ -1,6 +1,7 @@
 ### Communication environments
 - [Discord](https://discord.gg/h8R5NTH)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/1eN_qqqeJZVZwadf52xfzwwprLxN0WzOM)
+- [Slack](https://hackforla.slack.com/archives/CQZ5R91C5)
 
 
 ### Development resources
