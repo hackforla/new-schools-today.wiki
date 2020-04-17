@@ -1,33 +1,4 @@
-# **Technical Leadership: Benjamin Swerdlow**
-![](https://media-exp1.licdn.com/dms/image/C5603AQHjTGI5E6C-jA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=P4x5mtla_aVOqLa3GT1iKBBokLWywWr0i3N4Z6BmYFk)
-## [LinkedIn](https://www.linkedin.com/in/benswerdlow/)
-
-# **Administrative Project Management: Joshua Bubar**
-![](https://media-exp1.licdn.com/dms/image/C5603AQG8Ysf0yhQo6A/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=FO08R0rhVpHgS_fUjfl4PbPiVopN08yuwI_xlEHqUrQ)
-## [LinkedIn](https://www.linkedin.com/in/joshua-bubar-25331a118/)
-
-# **Visual Design/Project Management: Jacob Zwang**
-![](https://media-exp1.licdn.com/dms/image/C5603AQGP96mu1J-t8g/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=MyDTdcryo_4aT7qWIf1b9qNwIj_QQ2M9TCChQiOHEwQ)
-## [LinkedIn](https://www.linkedin.com/in/jacob-zwang-6b607b155/)
-
-# **Web Development: Ethan Hopkins**
-![](https://cdn.discordapp.com/attachments/680587872021250097/689335831902945280/Ethan.jpg)
-## [LinkedIn](https://www.linkedin.com/in/ethan-hopkins-23292819a/)
-
-# **Mobile Development: Henry Marks**
-![](https://media-exp1.licdn.com/dms/image/C5603AQHjZU_t45JYjA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=RjqfD0fzVfKlceF5Bczt-wetRE8rFHVJSckC-e1IYys)
-## [LinkedIn](https://www.linkedin.com/in/henryesmarks/)
-
-# **Mobile Development: Jason Telanoff**
-![](https://cdn.discordapp.com/attachments/680587872021250097/689341012643938312/Screen_Shot_2020-03-16_at_10.12.54_PM.png)
-## [LinkedIn](https://www.linkedin.com/in/jason-telanoff-5a3767198/)
-
-# **Development/writing: Araceli Aronin**
-![](https://media-exp1.licdn.com/dms/image/C5603AQEjpFPuMSI0qQ/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=-nbsbByi6YE1v5UgYaVfvArVny-ulABwOlCufOwPWP0)
-## [LinkedIn](https://www.linkedin.com/in/araceli-aronin-623698169/)
-
-# **Photography/Research: Yamato Irie**
-![](https://media-exp1.licdn.com/dms/image/C5603AQHq1Y29Rd32TA/profile-displayphoto-shrink_200_200/0?e=1590019200&v=beta&t=zgL4Dd7LPA1ym8SESdNVijkWjhy12CVuwFD0AumI7YM)
-## [LinkedIn](https://www.linkedin.com/in/yamato-irie-5a808314a/)
-# **Writing: Jordyn Feldman**
-![](https://cdn.discordapp.com/attachments/680587872021250097/689341689525043260/Screen_Shot_2020-03-16_at_9.37.34_PM.png)
+|  <img src="https://media-exp1.licdn.com/dms/image/C5603AQHjTGI5E6C-jA/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=FH24uoEVqnQECyGXjak6rmY35moYXdM8imCmsmzNzJQ" alt="drawing" width="150"/>  | <img src="https://media-exp1.licdn.com/dms/image/C5603AQG8Ysf0yhQo6A/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=9UoKeDkfovtl8b0wQkCnvVB70LGUCjkXL4b5IZY98H0" alt="drawing" width="150"/> | <img src="https://media-exp1.licdn.com/dms/image/C5603AQGP96mu1J-t8g/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=rnaDHDd6oDpJ5mQt9ATqBrBKZETu83UB3K-CxPpuR4Y" alt="drawing" width="150"/>     |
+| :---        |    :----:   |          ---: |
+|    <img src="https://media-exp1.licdn.com/dms/image/C5603AQEjpFPuMSI0qQ/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=QoWfpixLk4O8iITdhmNrnWHkaTa2mWK0hSDoUEELAE4" alt="drawing" width="150"/>  |    <img src="https://media-exp1.licdn.com/dms/image/C5603AQHjZU_t45JYjA/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=9Z1WvRtKBq0eFWPjUg2aqIaJWoJsHh5ja7vTNWZVKOw" alt="drawing" width="150"/>    | <img src="https://media-exp1.licdn.com/dms/image/C4E03AQHkCENcvKTnzQ/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=Z6w04EAQ8yrHrUO7847_4AcDjyWLM0YgjJPNvBwnz_I" alt="drawing" width="150"/>   |
+| <img src="https://media-exp1.licdn.com/dms/image/C5603AQHq1Y29Rd32TA/profile-displayphoto-shrink_200_200/0?e=1592438400&v=beta&t=yZ91KfS9weWq8qioqTVxYzM5JRqXa75FzvS0Z0wEb_k" alt="drawing" width="150"/>   | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Question_mark_%28black%29.svg/1200px-Question_mark_%28black%29.svg.png" alt="drawing" width="150"/>        | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Question_mark_%28black%29.svg/1200px-Question_mark_%28black%29.svg.png" alt="drawing" width="150"/>      |
