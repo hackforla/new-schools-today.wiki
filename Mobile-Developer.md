@@ -2,7 +2,7 @@
 
 2. Review the [New Schools Today Roadmap](https://docs.google.com/document/d/1e1b-dIXKDSRyA0BBsBJmnULWuGDliVQTW1bwgxAOj78/edit?usp=sharing).
 
-3. Review the [website kanban board](https://github.com/hackforla/new-schools-today/projects/3) Boards and identify an actionable backlog item.
+3. Review the [website kanban board](https://github.com/orgs/hackforla/projects/122/views/1) Boards and identify an actionable backlog item.
 
 4. Study [Flutter](https://flutter.dev/), [Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG), [Dart](https://dart.dev/),  and [Material Design Standards](https://material.io/design/).
 
