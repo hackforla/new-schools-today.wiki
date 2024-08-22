@@ -4,7 +4,7 @@ Developer resources:
 
 2. Review the [New Schools Today Roadmap](https://docs.google.com/document/d/1e1b-dIXKDSRyA0BBsBJmnULWuGDliVQTW1bwgxAOj78/edit?usp=sharing).
 
-3. Review the [website kanban board](https://github.com/orgs/hackforla/projects/122/views/1) Boards and identify an actionable backlog item.
+3. Review the [website kanban board](https://github.com/orgs/hackforla/projects/122/) Boards and identify an actionable backlog item.
 
 4. Study [Material UI](https://material-ui.com/) and [Material Design Standards](https://material.io/design/).
 
